@@ -1,0 +1,31 @@
+{
+  "_comment": "Official domains of commonly impersonated brands. Verify before relying on them.",
+  "brands": [
+    {"id": "google", "display": "Google", "domains": ["google.com", "google.com.sa", "google.co.uk", "gstatic.com", "googleapis.com", "youtube.com", "youtu.be", "gmail.com"]},
+    {"id": "microsoft", "display": "Microsoft", "domains": ["microsoft.com", "microsoftonline.com", "live.com", "office.com", "outlook.com", "windows.com"]},
+    {"id": "apple", "display": "Apple", "domains": ["apple.com", "icloud.com"]},
+    {"id": "amazon", "display": "Amazon", "domains": ["amazon.com", "amazon.sa", "amazon.ae", "amazon.co.uk", "amazonaws.com"]},
+    {"id": "paypal", "display": "PayPal", "domains": ["paypal.com", "paypal.me"]},
+    {"id": "facebook", "display": "Facebook", "domains": ["facebook.com", "fb.com", "fb.me", "messenger.com"]},
+    {"id": "instagram", "display": "Instagram", "domains": ["instagram.com"]},
+    {"id": "whatsapp", "display": "WhatsApp", "domains": ["whatsapp.com", "whatsapp.net", "wa.me"]},
+    {"id": "telegram", "display": "Telegram", "domains": ["telegram.org", "t.me", "telegram.me"]},
+    {"id": "netflix", "display": "Netflix", "domains": ["netflix.com"]},
+    {"id": "linkedin", "display": "LinkedIn", "domains": ["linkedin.com", "lnkd.in"]},
+    {"id": "github", "display": "GitHub", "domains": ["github.com", "githubusercontent.com", "github.io"]},
+    {"id": "twitter", "display": "X (Twitter)", "domains": ["twitter.com", "x.com", "t.co"]},
+    {"id": "tiktok", "display": "TikTok", "domains": ["tiktok.com"]},
+    {"id": "snapchat", "display": "Snapchat", "domains": ["snapchat.com"]},
+    {"id": "binance", "display": "Binance", "domains": ["binance.com"]},
+    {"id": "dhl", "display": "DHL", "domains": ["dhl.com"]},
+    {"id": "fedex", "display": "FedEx", "domains": ["fedex.com"]},
+    {"id": "aramex", "display": "Aramex", "domains": ["aramex.com"]},
+    {"id": "absher", "display": "Absher", "domains": ["absher.sa"]},
+    {"id": "nafath", "display": "Nafath", "domains": ["nafath.sa"]},
+    {"id": "najiz", "display": "Najiz", "domains": ["najiz.sa"]},
+    {"id": "stc", "display": "stc", "domains": ["stc.com.sa", "stcpay.com.sa"]},
+    {"id": "alrajhi", "display": "Al Rajhi Bank", "domains": ["alrajhibank.com.sa"]},
+    {"id": "snb", "display": "Saudi National Bank", "domains": ["snb.com.sa", "alahli.com"]},
+    {"id": "spl", "display": "Saudi Post (SPL)", "domains": ["splonline.com.sa", "spl.com.sa"]}
+  ]
+}
