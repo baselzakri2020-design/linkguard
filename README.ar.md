@@ -36,9 +36,9 @@ pip install -e .
 ```bash
 linkguard scan https://example.com --lang ar
 linkguard scan https://a.example https://b.example --format json
-linkguard scan -f urls.txt                     # رابط في كل سطر، و # للتعليقات
+linkguard scan -f urls.txt                     # one URL per line, # for comments
 linkguard scan http://paypal.com@evil.tk/login --lang ar --format md -o report.md
-linkguard scan https://example.com --fail-on suspicious   # لأدوات الأتمتة
+linkguard scan https://example.com --fail-on suspicious   # for CI pipelines
 ```
 
 | الخيار | المعنى |
@@ -152,7 +152,7 @@ $ linkguard scan https://github.com/login --lang ar
 
 ```bash
 pip install -e .
-python -m pytest -q      # 35 اختباراً
+python -m pytest -q      # 35 tests
 ```
 
 ## الترخيص
