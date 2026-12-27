@@ -11,7 +11,7 @@ from .reporting import render_json, render_markdown, render_text
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="linkguard",
-        description="LinkGuard — Offline & Sandboxed URL Threat Analyzer",
+        description="LinkGuard — explainable URL risk analyzer",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 

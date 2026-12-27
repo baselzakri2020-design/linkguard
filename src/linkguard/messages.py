@@ -10,7 +10,7 @@ VERDICT_LABELS: Dict[str, Dict[Verdict, str]] = {
     },
     "ar": {
         Verdict.NO_INDICATORS: "لا توجد مؤشرات خطورة",
-        Verdict.SUSPICIOUS: "مشتبه به",
+        Verdict.SUSPICIOUS: "مشبوه",
         Verdict.DANGEROUS: "خطير",
     },
 }
@@ -18,7 +18,7 @@ VERDICT_LABELS: Dict[str, Dict[Verdict, str]] = {
 RULE_TEXT: Dict[str, Tuple[str, str]] = {
     "LEX_DANGEROUS_SCHEME": (
         "Non-web executable scheme ({scheme}:) can run arbitrary code.",
-        "مخطط غير ويب ({scheme}:) قد ينفذ أوامر برمجية مباشرة.",
+        "بروتوكول غير ويب ({scheme}:) قد ينفذ أوامر برمجية مباشرة.",
     ),
     "LEX_OBFUSCATED_IP": (
         "Host uses an obfuscated numeric/hex IP address ({host}).",
@@ -97,8 +97,8 @@ RULE_TEXT: Dict[str, Tuple[str, str]] = {
         "نطاق دولي مرمز (Punycode) فُك ترميزه إلى '{unicode_host}'.",
     ),
     "HOMO_IDN": (
-        "Legitimate internationalized domain using {scripts} script.",
-        "نطاق دولي نظامي مكتوب بأبجدية {scripts}.",
+        "Internationalized domain name using {scripts} script (often legitimate, but verify it).",
+        "نطاق دولي مكتوب بأبجدية {scripts} (غالباً مشروع، لكن تأكد منه).",
     ),
     "BRAND_TYPOSQUAT": (
         "Domain '{domain}' is a lookalike/typosquat of {brand} ({legit}).",
