@@ -25,7 +25,7 @@
 ## التثبيت
 
 ```bash
-git clone https://github.com/<your-username>/linkguard.git
+git clone https://github.com/baselzakri2020-design/linkguard.git
 cd linkguard
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e .
